@@ -54,7 +54,7 @@ async def startup_event():
 
     # Load pre-built index if available, otherwise build it
     import os
-    if os.path.exists("data/vector_store.pkl.faiss"):
+    if os.path.exists("data/vector_store.pkl"):
         logger.info("Loading existing vector store...")
         vector_store.load("data/vector_store.pkl")
         cluster_manager.load("data/cluster_model.pkl")
