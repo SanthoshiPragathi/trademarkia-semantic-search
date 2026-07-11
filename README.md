@@ -1,4 +1,4 @@
-# Trademarkia AI/ML Engineer Task
+
 ## Semantic Search over 20 Newsgroups — Submission
 
 ---
